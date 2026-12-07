@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: The LineageOS Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <!-- NFC Antenna Location API -->
+    <bool name="device_foldable">true</bool>
+    <integer name="device_width">142</integer>
+    <integer name="device_height">143</integer>
+    <integer-array name="antenna_x">
+        <item>30</item>
+        <item>30</item>
+    </integer-array>
+    <integer-array name="antenna_y">
+        <item>10</item>
+        <item>10</item>
+    </integer-array>
+</resources>

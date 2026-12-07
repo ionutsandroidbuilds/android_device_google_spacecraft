@@ -1,0 +1,4 @@
+genfscon sysfs /devices/platform/sswrp_dpu@f400000/f7f8000.dsi2host/dw-dsi u:object_r:sysfs_display:s0
+genfscon sysfs /devices/platform/sswrp_dpu@f400000/f7f8000.dsi2host/dw-dsi/hs_clock u:object_r:sysfs_display:s0
+genfscon sysfs /devices/platform/sswrp_dpu@f400000/f7f8000.dsi2host/f7f8000.dsi2host.0 u:object_r:sysfs_display:s0
+genfscon sysfs /devices/platform/sswrp_dpu@f400000/f7f8000.dsi2host/f7f8000.dsi2host.0/backlight u:object_r:sysfs_leds:s0

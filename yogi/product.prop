@@ -1,0 +1,22 @@
+# Audio
+persist.vendor.audio.sw_offload=true
+
+# Bluetooth
+bluetooth.device_id.product_id=16669
+persist.bluetooth.sw_offload=true
+
+# Device family
+ro.build.device_family=PKK4CGY44CS49YI4
+
+# Foldable / Large screen
+persist.settings.large_screen_opt.enabled=true
+persist.wm.extensions.activity_embedding_guard_with_android_15=false
+
+# Quick start
+ro.quick_start.device_id=yogi
+
+# Pixel 11 Pro Fold (stock CP4A.261205.008.B2)
+bluetooth.profile.tmap.broadcast_media_receiver.enabled=true
+mmd.zram.writeback.partition_name=userdata_exp.zram
+ro.appsearch.feature.override_isolated_storage_migration_freeze=true
+ro.camera.default_app_social_media_parity_enabled=true

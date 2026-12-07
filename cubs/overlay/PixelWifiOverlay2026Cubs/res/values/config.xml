@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: The LineageOS Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <!-- bcm4383 does not support NL80211_CMD_REG_CHANGE events -->
+    <bool name="config_wifiDriverSupportedNl80211RegChangedEvent">false</bool>
+</resources>

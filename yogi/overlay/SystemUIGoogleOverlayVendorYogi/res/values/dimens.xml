@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: The LineageOS Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <dimen name="physical_fingerprint_sensor_center_screen_location_x">1080px</dimen>
+    <dimen name="physical_fingerprint_sensor_center_screen_location_y">800px</dimen>
+    <item name="proximity_sensor_secondary_threshold" format="float" type="dimen">5</item>
+    <item name="proximity_sensor_threshold" format="float" type="dimen">12</item>
+    <item name="proximity_sensor_threshold_latch" format="float" type="dimen">24</item>
+</resources>

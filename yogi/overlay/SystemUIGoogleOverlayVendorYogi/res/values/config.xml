@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: The LineageOS Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <integer-array name="config_doze_brightness_sensor_to_wallpaper_scrim_opacity">
+        <item>-1</item>
+        <item>51</item>
+        <item>0</item>
+        <item>0</item>
+        <item>0</item>
+    </integer-array>
+
+    <integer-array name="config_face_auth_props">
+        <item>540</item>
+        <item>80</item>
+        <item>51</item>
+    </integer-array>
+
+    <integer-array name="config_inner_face_auth_props">
+        <item>1988</item>
+        <item>80</item>
+        <item>53</item>
+    </integer-array>
+
+    <string-array name="doze_brightness_sensor_name_posture_mapping">
+        <item></item>
+        <item>Binned Brightness 1 (wake-up)</item>
+        <item>Binned Brightness 0 (wake-up)</item>
+        <item>Binned Brightness 0 (wake-up)</item>
+    </string-array>
+
+    <integer-array name="doze_single_tap_uses_prox_posture_mapping">
+        <item>1</item>
+        <item>1</item>
+        <item>0</item>
+        <item>0</item>
+    </integer-array>
+
+    <string-array name="proximity_sensor_posture_mapping">
+        <item></item>
+        <item>android.sensor.light</item>
+        <item></item>
+        <item></item>
+    </string-array>
+
+    <string-array name="proximity_sensor_secondary_posture_mapping">
+        <item></item>
+        <item>android.sensor.proximity</item>
+        <item></item>
+        <item></item>
+    </string-array>
+
+    <bool name="config_restToUnlockSupported">true</bool>
+
+    <string name="config_frontBuiltInDisplayCutoutProtection" translatable="false">m 590,91 a 50.5,50.5 0 0 0 -101,0 50.5,50.5 0 0 0 101,0 z</string>
+    <string name="config_innerBuiltInDisplayCutoutProtection" translatable="false">m 2040,80 a 52.5,52.5 0 0 0 -105,0 52.5,52.5 0 0 0 105,0 z</string>
+    <string name="config_lowLightMonitorLightSensorName" translatable="false">Auto Brightness 0</string>
+    <string name="config_protectedInnerCameraId" translatable="false">1</string>
+    <string name="config_protectedInnerPhysicalCameraId" translatable="false">6</string>
+    <string name="config_protectedInnerScreenUniqueId" translatable="false">local:4619827677550801152</string>
+    <string name="config_protectedPhysicalCameraId" translatable="false">5</string>
+    <string name="config_protectedScreenUniqueId" translatable="false">local:4619827677550801153</string>
+    <string name="proximity_sensor_secondary_type" translatable="false"></string>
+    <string name="proximity_sensor_type" translatable="false"></string>
+</resources>

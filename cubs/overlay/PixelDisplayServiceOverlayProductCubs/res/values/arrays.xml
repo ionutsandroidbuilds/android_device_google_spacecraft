@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: The LineageOS Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <array name="config_za_compensation_brightness_thresholds_list">
+        <item>@array/config_za_primary_display_brightness_thresholds_list</item>
+    </array>
+
+    <array name="config_za_compensation_images_list">
+        <item>@array/config_za_primary_display_compensation_images_list</item>
+    </array>
+
+    <array name="config_za_compensation_opr_thresholds">
+        <item>0.35</item>
+    </array>
+
+    <array name="config_za_primary_display_brightness_thresholds_list">
+        <item>@array/config_za_primary_display_condition1_brightness_thresholds</item>
+        <item>@array/config_za_primary_display_condition2_brightness_thresholds</item>
+    </array>
+
+    <array name="config_za_primary_display_compensation_images_list">
+        <item>@array/config_za_primary_display_condition1_compensation_images</item>
+        <item>@array/config_za_primary_display_condition2_compensation_images</item>
+    </array>
+
+    <array name="config_za_primary_display_condition1_brightness_thresholds">
+        <item>0.414634</item>
+        <item>0.426829</item>
+        <item>0.439024</item>
+        <item>0.451219</item>
+        <item>0.463415</item>
+        <item>0.585366</item>
+        <item>0.634146</item>
+        <item>0.682927</item>
+        <item>0.731707</item>
+        <item>0.780488</item>
+    </array>
+
+    <array name="config_za_primary_display_condition1_compensation_images">
+        <item>@drawable/ZACI_0_3_ZA9162</item>
+        <item>@drawable/ZACI_0_5_ZA8938</item>
+        <item>@drawable/ZACI_0_6_ZA8712</item>
+        <item>@drawable/ZACI_0_8_ZA8488</item>
+        <item>@drawable/ZACI_0_11_ZA8150</item>
+        <item>@drawable/ZACI_0_13_ZA7700</item>
+        <item>@drawable/ZACI_0_14_ZA7588</item>
+        <item>@drawable/ZACI_0_15_ZA7362</item>
+        <item>@drawable/ZACI_0_17_ZA7025</item>
+        <item>@drawable/ZACI_0_18_ZA6800</item>
+    </array>
+
+    <array name="config_za_primary_display_condition2_brightness_thresholds">
+        <item>0.414634</item>
+        <item>0.426829</item>
+        <item>0.439024</item>
+        <item>0.463415</item>
+        <item>0.487805</item>
+        <item>0.512195</item>
+        <item>0.536585</item>
+        <item>0.560976</item>
+        <item>0.585366</item>
+        <item>0.609756</item>
+        <item>0.634146</item>
+        <item>0.658537</item>
+        <item>0.682927</item>
+        <item>0.707317</item>
+        <item>0.731707</item>
+        <item>0.756098</item>
+        <item>0.780488</item>
+    </array>
+
+    <array name="config_za_primary_display_condition2_compensation_images">
+        <item>@drawable/ZACI_0_0_ZA9500</item>
+        <item>@drawable/ZACI_0_1_ZA9388</item>
+        <item>@drawable/ZACI_0_2_ZA9275</item>
+        <item>@drawable/ZACI_0_3_ZA9162</item>
+        <item>@drawable/ZACI_0_4_ZA9050</item>
+        <item>@drawable/ZACI_0_5_ZA8938</item>
+        <item>@drawable/ZACI_0_6_ZA8712</item>
+        <item>@drawable/ZACI_0_8_ZA8488</item>
+        <item>@drawable/ZACI_0_9_ZA8375</item>
+        <item>@drawable/ZACI_0_10_ZA8262</item>
+        <item>@drawable/ZACI_0_11_ZA8150</item>
+        <item>@drawable/ZACI_0_12_ZA8038</item>
+        <item>@drawable/ZACI_0_13_ZA7700</item>
+        <item>@drawable/ZACI_0_15_ZA7362</item>
+        <item>@drawable/ZACI_0_16_ZA7138</item>
+        <item>@drawable/ZACI_0_17_ZA7025</item>
+        <item>@drawable/ZACI_0_18_ZA6800</item>
+    </array>
+</resources>
