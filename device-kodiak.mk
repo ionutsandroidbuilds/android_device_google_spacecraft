@@ -19,10 +19,6 @@ endif
 # Inherit from malibu
 include device/google/malibu/common.mk
 
-# Audio
-PRODUCT_COPY_FILES += \
-    frameworks/av/services/audiopolicy/config/default_volume_tables.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio/config/default_volume_tables.xml
-
 # Framework resources
 $(call soong_config_set,framework_res,stable_ids,device/google/spacecraft/kodiak/framework-res-stable-ids.txt)
 
