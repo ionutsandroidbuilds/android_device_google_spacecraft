@@ -4,5 +4,7 @@
 #
 
 PRODUCT_MAKEFILES := \
+    $(LOCAL_DIR)/aosp_grizzly.mk \
     $(LOCAL_DIR)/aosp_kodiak.mk \
+    $(LOCAL_DIR)/lineage_grizzly.mk \
     $(LOCAL_DIR)/lineage_kodiak.mk
