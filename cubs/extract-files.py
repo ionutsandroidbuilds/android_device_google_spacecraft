@@ -80,6 +80,8 @@ blob_fixups: blob_fixups_user_type = {
         .replace_needed('av-audio-types-aidl-ndk.so', 'av-audio-types-aidl-ndk_stock.so'),
     'system_ext/lib64/av-audio-types-aidl-ndk_stock.so': blob_fixup()
         .fix_soname(),
+    'system_ext/priv-app/PixelDisplayService/PixelDisplayService.apk': blob_fixup()
+        .apktool_patch('../pixeldisplayservice-patches'),
     'vendor/bin/hw/android.hardware.composer.drm-hwc3-service': blob_fixup()
         .replace_needed('com.google.hardware.pixel.display-V24-ndk.so', 'com.google.hardware.pixel.display-V24-ndk_stock.so'),
     'vendor/lib64/com.google.hardware.pixel.display-V24-ndk_stock.so': blob_fixup()
