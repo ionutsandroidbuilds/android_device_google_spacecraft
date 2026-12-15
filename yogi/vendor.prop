@@ -49,7 +49,7 @@ ro.vendor.vibrator.hal.lra.max.voltage=11
 vendor.audio.hapticgenerator.distortion.output.gain=0.45
 
 # Wi-Fi
-ro.vendor.wifi.model=bcm4390
+ro.wifi.model=bcm4390
 
 # Pixel 11 Pro Fold (stock CP4A.261205.008.B2)
 debug.c2.use_dmabufheaps=1

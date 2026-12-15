@@ -37,7 +37,7 @@ ro.vendor.vibrator.hal.loc.coeff=3.290
 vendor.audio.hapticgenerator.distortion.output.gain=0.48
 
 # Wi-Fi
-ro.vendor.wifi.model=bcm4383
+ro.wifi.model=bcm4383
 
 # Pixel 11 (stock CP4A.261205.008.B2)
 debug.c2.use_dmabufheaps=1

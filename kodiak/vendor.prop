@@ -36,7 +36,7 @@ ro.vendor.vibrator.hal.loc.coeff=3.294
 vendor.audio.hapticgenerator.distortion.output.gain=0.48
 
 # Wi-Fi
-ro.vendor.wifi.model=bcm4390
+ro.wifi.model=bcm4390
 
 # Pixel 11 Pro XL (stock CP4A.261205.008.B2)
 debug.c2.use_dmabufheaps=1
